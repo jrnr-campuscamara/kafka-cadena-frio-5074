@@ -1,0 +1,8 @@
+2026-11-26T20:14:47 | particion=1 | offset=5 | vehiculo=CAM-04 | temp_c=-16.71 | lat=36.5282 | lon=-6.2823 | timestamp_iso=2026-11-26T19:14:47Z
+2026-11-26T20:14:48 | particion=1 | offset=6 | vehiculo=CAM-02 | temp_c=-16.66 | lat=36.7138 | lon=-4.4183 | timestamp_iso=2026-11-26T19:14:48Z
+2026-11-26T20:14:53 | particion=0 | offset=5 | vehiculo=CAM-03 | temp_c=-16.6 | lat=37.1858 | lon=-3.604 | timestamp_iso=2026-11-26T19:14:53Z
+2026-11-26T20:14:54 | particion=2 | offset=6 | vehiculo=CAM-01 | temp_c=-14.57 | lat=37.3905 | lon=-5.9926 | timestamp_iso=2026-11-26T19:14:54Z
+2026-11-26T20:14:55 | particion=0 | offset=6 | vehiculo=CAM-03 | temp_c=-15.73 | lat=37.1749 | lon=-3.5914 | timestamp_iso=2026-11-26T19:14:55Z
+2026-11-26T20:14:56 | particion=1 | offset=14 | vehiculo=CAM-02 | temp_c=-14.0 | lat=36.7248 | lon=-4.4197 | timestamp_iso=2026-11-26T19:14:56Z
+2026-11-26T20:15:04 | particion=2 | offset=11 | vehiculo=CAM-01 | temp_c=-16.88 | lat=37.3907 | lon=-5.9838 | timestamp_iso=2026-11-26T19:15:04Z
+2026-11-26T20:15:09 | particion=1 | offset=27 | vehiculo=CAM-04 | temp_c=-14.53 | lat=36.5211 | lon=-6.2793 | timestamp_iso=2026-11-26T19:15:09Z
